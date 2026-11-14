@@ -1,0 +1,7 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Eagle_Main") (type "KiCad") (uri "${EAGLE_KICAD_LIBRARY}/symbols/Eagle_Main.kicad_sym") (options "") (descr ""))
+	(lib (name "Eagle_Connectors") (type "KiCad") (uri "${EAGLE_KICAD_LIBRARY}/symbols/Eagle_Connectors.kicad_sym") (options "") (descr ""))
+	(lib (name "Eagle_Symbols") (type "KiCad") (uri "${EAGLE_KICAD_LIBRARY}/symbols/Eagle_Symbols.kicad_sym") (options "") (descr ""))
+	(lib (name "Eagle_Logo") (type "KiCad") (uri "${EAGLE_KICAD_LIBRARY}/symbols/Eagle_Logo.kicad_sym") (options "") (descr ""))
+)

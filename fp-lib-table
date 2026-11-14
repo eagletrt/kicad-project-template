@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Eagle_Connectors") (type "KiCad") (uri "${EAGLE_KICAD_LIBRARY}/footprints/Eagle_Connectors.pretty") (options "") (descr ""))
+	(lib (name "Eagle_Logos") (type "KiCad") (uri "${EAGLE_KICAD_LIBRARY}/footprints/Eagle_Main.pretty") (options "") (descr ""))
+	(lib (name "Eagle_Main") (type "KiCad") (uri "${EAGLE_KICAD_LIBRARY}/footprints/Eagle_Logos.pretty") (options "") (descr ""))
+)
